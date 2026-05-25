@@ -1,0 +1,21 @@
+{
+  "files.exclude": {
+    "**/.expo": true,
+    "**/.expo-shared": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/backend/venv": true,
+    "**/node_modules": true,
+    "**/venv": true
+  },
+  "search.exclude": {
+    "**/.expo": true,
+    "**/.expo-shared": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/backend/venv": true,
+    "**/node_modules": true,
+    "**/venv": true
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv/Scripts/python.exe"
+}
